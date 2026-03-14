@@ -5,7 +5,7 @@ This repository contains the **Backend API Source Code** for **Jahnon On Wheels*
 > ⚠️ **Note:** This is a sanitized "Mirror" repository. Sensitive information such as actual Database URLs, Django Secret Keys, and WhatsApp API Credentials have been replaced with placeholders. The models, logic, and API structure remain exactly as used in production.
 
 ## 🔗 Live Application
-- **Frontend App:** [jahnononweels.netlify.app](https://jahnononweels.netlify.app)
+- **Frontend App:** [Click Here to Visit](https://jahnonnweels.netlify.app/)
 - *(Backend is hosted on Render and serves as a headless API)*
 
 ## 🛠 Tech Stack
@@ -61,4 +61,4 @@ To run this project locally:
    python manage.py runserver
    ```
 
-*Designed and Developed by [Shaked Goren](https://github.com/shakedgoren)*
+*Designed and Developed by [Shaked Liloz](https://github.com/shakedgoren)*
